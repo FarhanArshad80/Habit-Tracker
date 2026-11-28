@@ -69,20 +69,6 @@ export function isScheduled(dateKey, days) {
   return normalizeSchedule(days).includes(weekdayOf(dateKey));
 }
 
-// The day before this one that the ritual is actually expected. A schedule
-// always holds at least one weekday, so this lands within seven steps.
-export function previousScheduledDay(dateKey, days) {
-  const schedule = normalizeSchedule(days);
-  let cursor = addDays(dateKey, -1);
-
-  for (let i = 0; i < 7; i++) {
-    if (schedule.includes(weekdayOf(cursor))) return cursor;
-    cursor = addDays(cursor, -1);
-  }
-
-  return cursor;
-}
-
 // Pauses. A ritual set aside for a fortnight — an injury, a holiday, a month
 // where it simply is not the thing to be doing — was previously a choice
 // between watching a streak die and deleting the ritual outright.
