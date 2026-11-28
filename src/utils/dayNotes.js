@@ -46,14 +46,6 @@ export function setNote(notes, dateKey, text) {
   return next;
 }
 
-export function hasNote(notes, dateKey) {
-  return normalizeNote(noteFor(notes, dateKey)) !== '';
-}
-
-export function countNotes(notes) {
-  return Object.keys(notes || {}).length;
-}
-
 // Anything off disk or out of storage is a stranger, the same way the habits
 // are: hand-edited, written by an older build, or simply not this. Rebuilt
 // key by key so one bad entry cannot put a paragraph, or an object, where the
