@@ -22,6 +22,8 @@ A habit tracker where every completed ritual lights up a point in a 14-day
 
 ## Getting started
 
+You need Node.js 20.19+ or 22.12+ (Vite 8 does not run on Node 18). With nvm, `nvm use` picks up the version from `.nvmrc`.
+
 ```bash
 npm install
 npm run dev
