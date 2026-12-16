@@ -3,6 +3,8 @@
 A habit tracker where every completed ritual lights up a point in a 14-day
 "constellation" trail, so streaks are something you can actually see.
 
+**Live demo:** https://habit-tracker-rouge-eta.vercel.app/
+
 ## Features
 
 - **Add / delete habits** with a name, icon, color, and weekly goal
